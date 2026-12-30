@@ -5,26 +5,26 @@ title: "The Virtue of Being Watched"
 description: "Are we good by conviction, or merely by circumstance?"
 category: "Moral Philosophy"
 ---
-Imagine being able to act without anyone ever discovering what you had done. No damaged reputation. No punishment. No need to explain yourself.
+A person returns a lost wallet while others are watching. Another returns one on an empty street. The owners receive the same benefit, yet we are inclined to admire the second person more.
 
-Would your idea of right and wrong remain the same?
+What exactly are we admiring: the deed, the intention, or the absence of an audience?
 
-In Plato's Republic, Glaucon introduces the Ring of Gyges, a ring that grants invisibility. The <button type="button" class="gloss" data-definition="An imagined situation used to examine an idea." data-definition-lang="en">thought experiment</button> challenges us to distinguish justice chosen for its own sake from justice practised because injustice is costly.
+In Book II of Plato’s Republic, Glaucon recounts the story of a ring that makes its wearer invisible. He uses it to challenge Socrates: would people continue to act justly if wrongdoing carried no risk of discovery? The challenge is not Plato’s final answer about justice; it is a question the dialogue must confront.
 
-It is tempting to conclude that every respectable person is merely waiting for a safe opportunity to misbehave. But that conclusion is as simplistic as assuming that every respectable appearance reflects a virtuous character.
+The modern equivalent need not involve magic. It might be the authority to make a decision nobody can challenge, the opportunity to take credit for another person’s work, or the ability to treat someone badly once their approval is no longer useful.
 
-Fear of consequences can restrain wrongdoing. So can empathy, conviction, habit and concern for people who will never know what we sacrificed for them.
+In such moments, reputation and character can come apart. But the distinction is not as clean as we might like. A person who behaves well partly because others expect it may still prevent real harm. Social accountability is valuable precisely because private conviction is not always sufficient.
 
-Power complicates this distinction. Someone who once needed our approval may no longer need it. Their politeness may disappear when dependence disappears. Yet power can also change <button type="button" class="gloss" data-definition="Rewards or pressures that influence behaviour." data-definition-lang="en">incentives</button>, create new pressures and alter behaviour. It does not merely uncover a fixed character; it can help shape one.
+Aristotle offers another way to think about this in Book II of the Nicomachean Ethics. Character is cultivated through repeated action. We learn to act well by practising good actions, although fully virtuous conduct also involves choosing them knowingly and for their own sake.
 
-The image of wolves waiting beyond the reach of a lamp is unsettling precisely because the light may have restrained a hunger it did not create.
+This complicates our suspicion of performed goodness. A child who initially shares because a teacher is watching may eventually discover the pleasure of generosity. An outward discipline can become an inward disposition. It can also remain a performance. Repetition alone does not settle which.
 
-But a person is not a wolf, and morality is not merely the brightness of a lamp.
+The danger begins when we become more concerned with appearing good than with the people our goodness is supposed to serve. We apologise to preserve our image rather than to repair an injury. We defend fairness when it benefits us and discover exceptions when it does not.
 
-Consider the employee who refuses to take credit for a colleague's work when nobody would challenge the claim. Or the person who returns money that could easily have gone unnoticed. Such actions are difficult to explain through reputation alone.
+Power makes these inconsistencies easier to act upon. It does not merely reveal a fixed character; it changes the pressures, rewards and habits through which character develops. This is why even decent people need institutions that limit their power.
 
-The more interesting question is not whether goodness is always genuine, but whether we can cultivate a <button type="button" class="gloss" data-definition="An inner sense of right and wrong." data-definition-lang="en">conscience</button> that survives the disappearance of an audience.
+There is no need to reject recognition or praise. The wish to be appreciated is human. The more demanding question is whether our concern for another person survives when appreciation is unavailable.
 
-We are often quick to test other people's loyalty when their circumstances change. Perhaps the more uncomfortable experiment is to examine our own behaviour when we acquire the freedom to disregard someone.
+The measure of character is not whether we have an audience. It is whether the person affected by our choices continues to matter when the audience disappears.
 
-*Who are we when being good is no longer useful?*
+<small>Further reading: Plato, <em>Republic</em>, Book II, 359c–360d; <a href="https://www.cambridge.org/core/books/abs/aristotle-nicomachean-ethics/book-ii/FCD6130C815EFDE5040AE0CDD7F2D0F5">Aristotle, <em>Nicomachean Ethics</em>, Book II</a>.</small>

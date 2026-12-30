@@ -5,32 +5,24 @@ title: "The Infinity of a Heart"
 description: "On remembering one love while discovering another."
 category: "Love & Philosophy"
 ---
-Imagine a solid mathematical ball. Divide its points into a finite number of extraordinary sets, rearrange them without stretching, and you can obtain two balls identical in size to the original.
+There is a peculiar guilt in discovering that life can be beautiful again. Someone once occupied the centre of our world, and now another person makes us laugh in a way we had almost forgotten. The laughter is innocent; the guilt arrives afterwards.
 
-This is the Banach–Tarski paradox. Its pieces are <button type="button" class="gloss" data-definition="Sets for which ordinary volume cannot consistently be assigned." data-definition-lang="en">non-measurable sets</button>, not fragments of physical matter. It is a theorem about mathematical space, not a way to duplicate objects. Yet its challenge to our intuition offers a curious metaphor for love.
+We wonder whether the new happiness has exposed something false about the old one. If we can love again, did we ever love as deeply as we believed?
 
-We often imagine the heart as a coin. Once given away, it cannot be spent again. If someone leaves carrying it, what remains for another person?
+This question assumes that love is a finite possession, something transferred from one person to another. But a life is not an account book. The affection we feel for a friend does not necessarily diminish our affection for a sibling. Why must the history of romantic love be governed by a different arithmetic?
 
-But affection is not a conserved quantity. A memory can retain its tenderness even as a new relationship acquires a meaning of its own.
+Mathematics offers an unusual analogy. The Banach–Tarski theorem describes how a mathematical ball can be partitioned into finitely many sets and rearranged into two balls of the original size. It concerns abstract sets, not physical matter. Its relevance here is only metaphorical: familiar intuitions about quantity do not always survive a change of subject.
 
-Abbas Tabish draws a distinction between the recurrence of love and the irreplaceability of a person:
+Love, too, resists being measured as though it were a substance. What we can give, however, is limited. Time, attention and the promises we make are not infinite. A person may carry affection for someone absent while still owing honesty to someone present.
 
-<blockquote class="verse"><p lang="hi">इक मोहब्बत तो कई बार भी हो सकती है<br>एक ही <button type="button" class="gloss" data-definition="व्यक्ति" data-definition-lang="hi">शख़्स</button> कई बार नहीं हो सकता</p><p><em>Ik mohabbat to kai baar bhi ho sakti hai,<br>Ek hi shakhs kai baar nahin ho sakta.</em></p><p>Love may happen more than once;<br>The same person cannot happen twice.</p><cite>— Abbas Tabish · English rendering by Khayaalnama</cite></blockquote>
+The distinction matters. Remembering a former love is different from secretly asking a new partner to compete with it. Memory can be a room in which we occasionally sit; it need not become the house in which someone else is expected to live.
 
-The legends of Layla and Majnun, Shirin and Farhad, give enduring form to devotion and separation. Yet when we turn their tragedies into a test of ordinary love, survival itself begins to look like betrayal.
+Nor must a new love reproduce the old one. The person who comes later encounters a different version of us, shaped in part by the very relationship that ended. To expect the same tenderness in the same form is to deny both people their individuality.
 
-Waseem Barelvi offers a different image of separation:
+We sometimes romanticise permanent suffering because it seems to testify to permanent devotion. Yet suffering is an unreliable witness. A person can remain miserable out of habit, fear or wounded pride; another can recover without having loved any less sincerely.
 
-<blockquote class="verse"><p lang="hi">वो दिन गए कि मोहब्बत थी <button type="button" class="gloss" data-definition="जीवन को दाँव पर लगाना" data-definition-lang="hi">जान की बाज़ी</button><br>किसी से अब कोई बिछड़े तो मर नहीं जाता</p><p><em>Woh din gaye ki mohabbat thi jaan ki baazi,<br>Kisi se ab koi bichhde to mar nahin jaata.</em></p><p>Gone are the days when love was a wager of life;<br>Parting from someone need not mean dying.</p><cite>— Waseem Barelvi · English rendering by Khayaalnama</cite></blockquote>
+There is a quieter fidelity available to us: to remember what was beautiful without rewriting what was painful, and to let the present have a character of its own.
 
-Surviving a love does not establish that it was shallow. Nor does remembering someone establish that we are incapable of loving again.
+The heart does not need to forget its history in order to have a future. The past was real. So is the hand we are holding now.
 
-There is, however, a distinction between carrying a memory and keeping another person waiting while we remain unavailable. A new partner deserves honesty, presence and the freedom to decide what kind of relationship they want. The capacity to feel more than one attachment does not erase our commitments.
-
-Perhaps the heart resembles the mathematical paradox only in this limited sense: our familiar arithmetic is not always adequate to describe it.
-
-The past need not become a lie for the present to become true.
-
-*What if moving forward is not the subtraction of a love, but the discovery of another possibility?*
-
-<small>Further reading: <a href="https://math.hmc.edu/funfacts/banach-tarski-paradox/">Banach–Tarski paradox — Harvey Mudd College</a> · <a href="https://www.rekhta.org/ghazals/jo-bhii-min-jumla-e-ashjaar-nahiin-ho-saktaa-abbas-tabish-ghazals?lang=hi">Abbas Tabish — Rekhta</a> · <a href="https://www.rekhta.org/couplets/vo-din-gae-ki-mohabbat-thii-jaan-kii-baazii-waseem-barelvi-couplets-1?lang=hi">Waseem Barelvi — Rekhta</a></small>
+<small>Further reading: <a href="https://math.hmc.edu/funfacts/banach-tarski-paradox/">Banach–Tarski paradox — Harvey Mudd College</a> (mathematical background).</small>

@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 khayaal: "011"
 title: "At the Edge of an Unwritten Journey"
 description: "On becoming someone we have yet to meet."

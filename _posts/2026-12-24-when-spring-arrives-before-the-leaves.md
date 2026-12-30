@@ -5,26 +5,30 @@ title: "When Spring Arrives Before the Leaves"
 description: "On healing and the time it takes to feel whole again."
 category: "Healing"
 ---
-The difficult period is over. The conversation you feared has happened. The door you needed to close is closed. Everyone expects you to feel lighter now.
+A room can become peaceful long before the person sitting in it feels safe. The argument has ended, the difficult decision has been made, the uncertainty has passed. Yet the body still seems to be listening for a sound that no longer comes.
 
-Perhaps you expected it too.
+We expect relief to arrive with the removal of its cause. When it does not, we suspect that we are failing at recovery. We have survived the winter; surely the branches should be green.
 
-Yet there are mornings when the old heaviness returns, even though the circumstances that once explained it have changed.
+But spring is first a change in conditions, not an immediate transformation of everything that endured the cold.
 
-Javed Akhtar describes this interval through the image of a changing season:
+There is a difference between being free to live differently and knowing how to do so. Someone accustomed to criticism may find an innocent question threatening. Someone who has spent months waiting for bad news may struggle to enjoy an uneventful day. Old habits do not necessarily disappear when their original purpose disappears.
 
-<blockquote class="verse"><p lang="hi">ज़रा मौसम तो बदला है मगर पेड़ों की <button type="button" class="gloss" data-definition="पेड़ों की डालियाँ" data-definition-lang="hi">शाख़ों</button> पर<br>नए पत्तों के आने में अभी कुछ दिन लगेंगे</p><p><em>Zara mausam to badla hai magar pedon ki shaakhon par,<br>Naye patton ke aane mein abhi kuchh din lagenge.</em></p><p>The season has begun to change, but on the branches<br>It will take a few more days for new leaves to appear.</p><cite>— Javed Akhtar · English rendering by Khayaalnama</cite></blockquote>
+Ghalib describes the strange familiarity that can develop through hardship:
 
-There is a difference between the removal of a difficulty and the recovery of a person. Habits formed during uncertainty may persist after it ends. We may still anticipate an argument in a peaceful room or hesitate before trusting a kindness that asks nothing of us.
+<blockquote class="verse"><p lang="hi">रंज से ख़ूगर हुआ इंसाँ तो मिट जाता है रंज<br>मुश्किलें मुझ पर पड़ीं इतनी कि आसाँ हो गईं</p><p><em>Ranj se khoogar hua insaan to mit jaata hai ranj<br>Mushkilein mujh par padeen itni ki aasaan ho gayin</em></p><p>When one grows accustomed to sorrow, its sting fades;<br>So many hardships befell me that they became easy.</p><cite>— <a href="https://rekhta.org/ghazals/sab-kahaan-kuchh-laala-o-gul-men-numaayaan-ho-gaiin-mirza-ghalib-ghazals">Mirza Ghalib</a> · English rendering by Khayaalnama</cite></blockquote>
 
-Healing is not always visible. Sometimes it is the first afternoon in which a memory does not occupy the entire afternoon. Sometimes it is an ordinary meal that tastes good again.
+His verse speaks of becoming accustomed to difficulty, not of a universal cure. There is a difference between learning to endure pain and no longer having to organise one's life around it.
 
-<blockquote class="verse"><p lang="hi">बहुत से <button type="button" class="gloss" data-definition="पीला या मुरझाया" data-definition-lang="hi">ज़र्द</button> चेहरों पर <button type="button" class="gloss" data-definition="दुख की धूल या उदासी की परत" data-definition-lang="hi">ग़ुबार-ए-ग़म</button> है कम बे-शक पर<br>उन को मुस्कुराने में अभी कुछ दिन लगेंगे</p><p><em>Bahut se zard chehron par ghubaar-e-gham hai kam be-shak par,<br>Un ko muskuraane mein abhi kuchh din lagenge.</em></p><p>The dust of sorrow has certainly thinned on many pale faces;<br>Yet it will take a few more days for them to smile.</p><cite>— Javed Akhtar · English rendering by Khayaalnama</cite></blockquote>
+Recovery can require learning unfamiliar things: how to rest without guilt, how to accept kindness without searching for its hidden cost, how to make plans without preparing for their collapse. Peace itself can feel unfamiliar.
 
-We should not turn patience into another demand. Some wounds need practical changes, companionship or professional support, not merely time. And recovery need not mean returning to exactly who we were before.
+The first signs of change are often too ordinary to recognise. A meal tastes good. A song becomes enjoyable rather than unbearable. We make a small plan for next week without immediately imagining why it might fail.
+
+None of these moments guarantees that tomorrow will be easier. Nor does a difficult tomorrow cancel them. A life can be moving towards greater freedom without doing so in a straight line.
+
+Time alone is not always enough. Some difficulties require practical changes, supportive relationships or professional care. Patience should not become an excuse to remain in circumstances that continue to injure us.
+
+And healing need not restore the person we were before. There may be things we no longer want, boundaries we now understand, and forms of happiness we could not previously imagine.
 
 A tree does not recover last year's leaves. It grows new ones.
 
-*Can we allow ourselves a season of change without insisting that every branch must already be green?*
-
-<small>Further reading: <a href="https://rekhta.org/ghazals/zaraa-mausam-to-badlaa-hai-magar-pedon-kii-shaakhon-par-nae-patton-ke-aane-men-abhii-kuchh-din-lagenge-javed-akhtar-ghazals?lang=hi">Javed Akhtar — Rekhta</a></small>
+When the first leaf appears, it does not explain the winter. It simply belongs to another season.

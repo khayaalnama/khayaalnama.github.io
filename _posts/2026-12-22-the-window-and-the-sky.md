@@ -5,22 +5,28 @@ title: "The Window and the Sky"
 description: "On the unequal scale of our emotional worlds."
 category: "Love & Longing"
 ---
-There was a window through which I used to look at the sky. I knew the changing colours, the familiar clouds, the precise hour at which the light disappeared.
+From a window, the sky can appear to be the whole world. We learn its colours, wait for its evening light, and notice the smallest changes in its weather.
 
-From that window, the sky seemed to be everything.
+From the sky, that window is almost invisible.
 
-Yet from the sky, the window was barely visible.
+There is something unsettling about the difference in scale. The same encounter can become a landmark in one life and an incidental memory in another. Neither person necessarily understands the distance between those experiences.
 
-<blockquote class="verse"><p lang="hi">जिस खिड़की से मैं पूरा आसमान देखता था<br>उस आसमान से मेरी खिड़की नज़र भी नहीं आती</p><p><em>Jis khidki se main poora aasmaan dekhta tha,<br>Us aasmaan se meri khidki nazar bhi nahin aati.</em></p><p>Through that window I watched the entire sky;<br>From that sky, my window cannot even be seen.</p><cite>— Author unknown · English rendering by Khayaalnama</cite></blockquote>
+We remember a sentence spoken on an ordinary afternoon. Years later, we can recall its tone, the light in the room, the exact moment at which it made us feel understood. The person who spoke it may remember nothing of the afternoon at all.
 
-Perhaps this is the quietest cruelty of unequal affection. Nothing has to be deliberately taken away from us. The other person may simply inhabit a world in which our significance is different from theirs in ours.
+It is tempting to call this unfair. But affection does not distribute significance equally. The fact that a gesture changed our world does not mean the person who made it intended to change anything.
 
-We remember a conversation they have forgotten. We give meaning to a gesture they scarcely noticed. We construct a whole landscape from a moment that was, for them, only a passing view.
+Ghalib captures the limits of our authority over feeling:
 
-There is no reliable arithmetic for measuring another person's affection. But there is a difference between the tenderness of our interpretation and the evidence of their participation.
+<blockquote class="verse"><p lang="hi">इश्क़ पर ज़ोर नहीं है ये वो आतिश ग़ालिब<br>कि लगाए न लगे और बुझाए न बने</p><p><em>Ishq par zor nahin hai, ye woh aatish Ghalib<br>Ki lagaaye na lage aur bujhaaye na bane</em></p><p>Love cannot be commanded; it is a fire, Ghalib,<br>That cannot be kindled or extinguished at will.</p><cite>— <a href="https://rekhta.org/couplets/ishq-par-zor-nahiin-hai-ye-vo-aatish-gaalib-mirza-ghalib-couplets">Mirza Ghalib</a> · English rendering by Khayaalnama</cite></blockquote>
 
-Their sky is not obliged to revolve around our window. And our window need not remain forever open in the same direction.
+We cannot command affection into existence, either in ourselves or in someone else. Yet we can decide how much of our life to arrange around a feeling that is not returned.
 
-Perhaps we can keep the memory of that beautiful sky without forgetting the room in which we ourselves live.
+This is difficult because longing has an imaginative generosity. It fills gaps, supplies explanations and turns small possibilities into elaborate futures. Sometimes it gives us a more beautiful world than the one available to us. Sometimes it prevents us from noticing the world that is actually there.
 
-*How much of our world have we allowed a single view to become?*
+The answer is not to become suspicious of every tenderness. Nor is it to demand perfect symmetry from the people we love. Human relationships rarely balance with mathematical precision. What matters is whether both people participate in the relationship rather than one person continually imagining participation on behalf of the other.
+
+There is dignity in admitting that something meant more to us than it did to someone else. Our experience does not become worthless because it was not shared in equal measure. But its meaning does not create a debt that the other person must repay.
+
+The window was real. The light that entered through it was real. So was the room around it, with its unopened books and neglected corners.
+
+The sky had never promised to belong to the window. It was we who had mistaken the limits of our view for the limits of the world.

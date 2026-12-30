@@ -5,28 +5,28 @@ title: "The Art of Staying in Love"
 description: "On compatibility as something we cultivate."
 category: "Relationships"
 ---
-Early in a relationship, similarities can feel like revelations. The same music, the same humour, the same way of looking at a rainy evening. We mistake the pleasure of recognition for a promise that understanding will always be effortless.
+At the beginning of love, being understood can feel like a miracle. Someone laughs at the same peculiar things, notices the same details, and seems to recognise a person we have struggled to explain to others.
 
-Then ordinary life arrives.
+We call this compatibility. Sometimes it is. Sometimes it is the pleasure of discovering similarities before life has asked us to negotiate our differences.
 
-One person needs silence after an argument; the other needs conversation. One finds comfort in planning; the other in spontaneity. Neither preference is necessarily wrong, yet each can feel like rejection to the other.
+Ordinary life eventually introduces a less romantic vocabulary: tiredness, money, family, unfinished chores, the need to be alone. One person wants to resolve an argument immediately; the other needs time to find the words. Both may be trying to protect the relationship while interpreting the other’s behaviour as withdrawal.
 
-<button type="button" class="gloss" data-definition="The ability to coexist well, including through differences." data-definition-lang="en">Compatibility</button> is partly discovered, but it is also cultivated. Shared values and mutual attraction matter; so does the ability to negotiate differences without humiliating each other.
+Love then requires something more difficult than recognition. It requires curiosity about a person whose experience is not identical to ours.
 
-Love asks us to learn a language we were not raised speaking: the particular language in which another person experiences care.
+Erich Fromm’s <em>The Art of Loving</em> (1956) approaches love as a capacity that requires cultivation, rather than merely a fortunate encounter. This distinction is useful because it moves our attention from finding the right person towards the kind of attention we are capable of offering.
 
-A question asked instead of an accusation. An apology without a defence attached. A willingness to recognise that an intention can be kind while its effect is painful.
+But attention is not the same as constant agreement. To understand why someone is hurt is not necessarily to accept their account of everything that happened. Two people can disagree without making the disagreement a referendum on their affection.
 
-These are not dramatic gestures. They are skills, and skills require practice.
+The most consequential moments in a relationship are often small: whether an apology becomes an argument about intention; whether a request for space is treated as punishment; whether a private vulnerability later becomes ammunition in a quarrel.
 
-The romantic ideal often imagines that the right person will understand us without explanation. But expecting another person to read our silence can be a way of avoiding the <button type="button" class="gloss" data-definition="Openness to emotional uncertainty or hurt." data-definition-lang="en">vulnerability</button> of speaking plainly.
+These moments accumulate. They determine whether honesty becomes easier or more dangerous with time.
 
-There is something more generous in being willing to learn each other than in demanding to be understood immediately.
+There is also a quieter challenge: the person we love will change. The ambitions that once defined them may become less important. Their needs may acquire a different shape. A relationship built entirely around an early version of someone can become a beautiful prison for the person they are becoming.
 
-Still, love cannot be built by one person's patience alone. Staying through <button type="button" class="gloss" data-definition="Pressure or control that undermines free choice." data-definition-lang="en">coercion</button>, contempt or repeated harm is not a requirement of devotion. Some differences concern fundamental needs or values that cannot be reconciled without one person abandoning themselves.
+To remain interested in another person is to allow them to surprise us without treating every change as a betrayal.
 
-The art of staying is therefore not the art of enduring everything. It is the practice of repairing what can be repaired, respecting what cannot be changed, and recognising when mutual effort is absent.
+None of this means that every relationship can or should be preserved. Mutual effort cannot be manufactured by one person’s devotion. Safety, respect and freedom matter more than the endurance of a bond. Sometimes leaving is the only honest recognition of what a relationship has become.
 
-Perhaps a lasting relationship is not one in which two people never disappoint each other. It is one in which disappointment can be spoken about without making either person afraid to be honest.
+Where love can grow, however, its continuity is not secured by keeping everything unchanged. It is renewed in the willingness of two people to encounter each other again.
 
-*Are we searching only for someone who understands us, or are we also becoming someone capable of understanding another?*
+The art of staying in love is not to preserve the person we first met. It is to make room for the person who keeps arriving.

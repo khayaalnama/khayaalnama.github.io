@@ -1,44 +1,32 @@
 ---
 layout: post
 khayaal: "005"
-title: "The Five Stages of Letting Go"
-description: "When longing becomes a lesson in release."
+title: "The Things We Leave Behind"
+description: "On grieving the future we imagined."
 category: "Human emotions"
 ---
-At first, a few minutes of someone's attention can illuminate an entire day. Later, those same minutes begin to feel painfully insufficient. Eventually, we may stop asking for anything at all.
+The first thing we lose is not always the person. Sometimes it is the ordinary future we had arranged around them: the message we expected at night, the story we were saving for the weekend, the small certainty of being someone’s first thought.
 
-This is not a universal psychological sequence. It is one possible emotional journey through a relationship in which affection and expectation gradually cease to meet.
+When affection becomes uncertain, we often become more attentive to it. A brief reply acquires enormous significance. A silence becomes something to interpret. We begin to live not quite in the relationship, but in anticipation of its next sign of life.
 
-### I. क़ुबूलियत — Acceptance
+At first, we accommodate. Then we ask. Sometimes we complain. Eventually, if nothing changes, we begin to notice how much of ourselves has been spent trying to make an uncertain thing certain.
 
-In the beginning, we make room for what is available. A late reply, a brief meeting, a promise without a date. The incompleteness seems almost beautiful because possibility fills the spaces that reality has left empty.
+These are not universal stages of grief. They are movements that can recur in a single afternoon. We can understand that a relationship is over and still reach for the phone as though understanding had changed nothing.
 
-### II. उम्मीद — Expectation
+Ghalib gives the heart permission to be vulnerable:
 
-As attachment deepens, we begin to want <button type="button" class="gloss" data-definition="Mutual exchange of care or effort." data-definition-lang="en">reciprocity</button>. We wish to matter in their world as they matter in ours. This is not necessarily selfishness; mutual care is a reasonable desire. But an unspoken expectation can become a private contract the other person never agreed to.
+<blockquote class="verse"><p lang="hi">दिल ही तो है न संग-ओ-ख़िश्त दर्द से भर न आए क्यूँ<br>रोएँगे हम हज़ार बार कोई हमें सताए क्यूँ</p><p><em>Dil hi to hai na sang-o-khisht, dard se bhar na aaye kyun<br>Royenge hum hazaar baar, koi hamein sataaye kyun</em></p><p>It is a heart, not stone or brick; why should it not fill with pain?<br>We shall weep a thousand times; why should anyone torment us?</p><cite>— <a href="https://rekhta.org/couplets/dil-hii-to-hai-na-sang-o-khisht-dard-se-bhar-na-aae-kyuun-mirza-ghalib-couplets">Mirza Ghalib</a> · English rendering by Khayaalnama</cite></blockquote>
 
-### III. शिकायत — Grievance
+There is no shame in having wanted more. Mutual affection is a reasonable hope. But hope becomes costly when we continually mistake the possibility of a relationship for the relationship itself.
 
-We begin to remember the unanswered messages more clearly than the affectionate ones. Inconsistent attention can keep us searching for <button type="button" class="gloss" data-definition="Comfort that reduces uncertainty or fear." data-definition-lang="en">reassurance</button>. What feels like an increase in love may sometimes be an increase in uncertainty.
+Leaving then involves two losses: the person as they were, and the person we believed they might become with us. The second can be harder to mourn because it has no history against which to test our imagination. An unlived future can remain perfect indefinitely.
 
-We ask for more, not always because our affection has grown, but because our sense of security has diminished.
+Even after a decision has been made, habits linger. We see something amusing and instinctively think of sending it. We hear good news and briefly forget that the person is no longer the one we tell. The mind has accepted a fact that ordinary life is still learning.
 
-### IV. एहसास — Realisation
+One day, however, we discover that an evening has passed without waiting for anything. It is a modest event. No revelation announces it. We may even feel guilty for the relief, as though pain had been the last remaining proof of our sincerity.
 
-There comes a moment when we recognise that the intensity of our feelings cannot determine another person's feelings. We can communicate our needs, but we cannot negotiate someone into loving us.
+But there is no obligation to preserve suffering in order to honour affection. We can acknowledge what mattered, regret what failed, and still become interested in the world beyond it.
 
-This recognition hurts because we are grieving not only what happened, but what we had imagined might happen.
+Letting go is not an achievement we must perform for the person who left. It is the slow return of our attention to a life that belongs to us.
 
-### V. रिहाई — Release
-
-Majrooh Sultanpuri's lines describe the strange aftermath of leaving:
-
-<blockquote class="verse"><p lang="hi">उठने को उठ तो आए तिरे <button type="button" class="gloss" data-definition="दहलीज़ या दरवाज़ा" data-definition-lang="hi">आस्ताँ</button> से हम<br>अब सोचते हैं लाएँगे तुझ-सा कहाँ से हम</p><p><em>Uthne ko uth to aaye tire aastaan se hum,<br>Ab sochte hain laayenge tujh-sa kahaan se hum.</em></p><p>I did rise and leave your threshold;<br>Now I wonder where I will find another like you.</p><cite>— Majrooh Sultanpuri (attribution supplied; not independently verified) · English rendering by Khayaalnama</cite></blockquote>
-
-Leaving does not necessarily end affection. Sometimes it ends the repeated negotiation with a reality we cannot change.
-
-These stages can overlap, reverse or never occur. Some relationships grow through honest conversation; others end before expectation becomes resentment. Pain is not a measure of devotion.
-
-Perhaps the most difficult part of letting go is that we are not merely saying goodbye to someone else. We are also saying goodbye to a version of ourselves that existed in their company.
-
-*How do we reclaim that part of ourselves without returning to the place where we left it?*
+The story we imagined may remain unfinished. Our own need not.

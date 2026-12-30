@@ -5,22 +5,26 @@ title: "Beyond the Lens"
 description: "On self-worth and the limitations of being seen."
 category: "Self-Worth"
 ---
-A photograph of the moon rarely resembles the moon that made us stop walking.
+A photograph of the moon rarely resembles the moon that made us stop walking. The camera records a small pale circle; our memory contains the cold air, the darkness of the trees and the peculiar stillness of the evening.
 
-The camera records a small, pale circle. The sky we remember was immense. We do not conclude that the moon was disappointing; we recognise that the instrument failed to capture something about the experience.
+The photograph is not necessarily false. It is incomplete.
 
-Why are we less generous when the subject is ourselves?
+Something similar happens when another person forms an impression of us. They encounter a particular version of our behaviour under particular circumstances. Their memories, expectations and preferences help determine what becomes visible to them.
 
-A person's impression of us is formed through a particular encounter, their expectations, their memories and the qualities they know how to recognise. It is a perspective, not a complete account of our existence.
+A quiet person may seem thoughtful to one observer and indifferent to another. A direct question may be received as honesty or aggression. Sometimes the difference lies in the observer; sometimes it lies in the way the question was asked.
 
-Yet a rejection can feel like a verdict. Someone's inability to appreciate our affection becomes evidence that our affection is inadequate. A failure to belong in one room becomes a suspicion that we do not belong anywhere.
+The difficulty begins when we treat an impression as a complete account of who we are. Rejection becomes a verdict. Praise becomes a temporary certificate of worth. We move from one observer to another, hoping the next photograph will finally settle the question of our value.
 
-This is one danger of making <button type="button" class="gloss" data-definition="Approval or reassurance received from other people." data-definition-lang="en">external validation</button> the foundation of <button type="button" class="gloss" data-definition="A sense of personal value." data-definition-lang="en">self-worth</button>. The foundation shifts whenever the observer changes.
+There is a psychological cost to living this way. We become preoccupied not with what we are doing, but with how it is being received. We may learn to perform the qualities that earn approval while neglecting the qualities that make our lives meaningful.
 
-The metaphor has a limit. Unlike the moon, we can behave in ways that genuinely hurt others. Sometimes an uncomfortable reflection reveals something we need to examine. Not every criticism is a distortion, and not every compliment is accurate.
+Yet the moon metaphor has a limit. The moon cannot listen to criticism or change its conduct. We can. An uncomfortable account of ourselves may reveal something that our preferred self-image has concealed.
 
-The challenge is to distinguish useful feedback from a judgement that merely reflects another person's preferences or limitations.
+It is worth asking whether criticism identifies a specific action, whether it comes from someone with enough knowledge to judge it, and whether similar concerns recur across independent relationships. These questions are more useful than deciding in advance that every critic is wrong.
 
-We need not insist that every observer is mistaken. We need only remember that no observer sees everything.
+Self-worth and accountability need not be enemies. We can acknowledge that we behaved badly without concluding that we are incapable of behaving better. We can recognise that someone’s preferences exclude us without turning those preferences into a universal standard.
 
-*What would remain of our opinion of ourselves if we stopped treating every photograph as the whole sky?*
+And we can extend the same generosity to others. The person we have dismissed as cold may have a history we do not know. This does not require us to tolerate harmful behaviour; it asks us to distinguish what we have observed from everything we have inferred.
+
+No single observer possesses the whole of us. Neither do we possess a perfectly complete account of ourselves.
+
+The task is not to find a flawless photograph. It is to live a life that can withstand being seen from more than one angle.
