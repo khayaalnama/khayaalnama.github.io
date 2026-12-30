@@ -1,0 +1,7 @@
+1. Create a project at https://console.firebase.google.com/ (Spark free plan, no Analytics needed).
+2. Build > Authentication > Get started > Sign-in method > Anonymous > Enable. Under Settings > Authorized domains add khayaalnama.github.io if needed.
+3. Build > Firestore Database > Create database, choose Standard edition and production mode. Choose a region near readers. In Rules paste the entire firestore.rules file and Publish.
+4. Project settings > General > Your apps > Web (</>) > register Khayaalnama. Copy the firebaseConfig object into assets/engagement-config.js, replacing the empty object. Never paste service account credentials.
+5. Upload index.html, essays.html, _layouts and assets to GitHub. Do not upload setup. Test in two browser profiles.
+6. Moderate in Firebase console > Firestore > khayaals > article number > comments > document. Change approved to true to publish, false to hide, or delete spam. Only console administrators can do this.
+Reads are unique per anonymous browser identity, not every refresh. One like, editable rating, and one comment per identity per article. Clearing browser data can create a new identity. No strong bot protection; consider App Check before public promotion. Public counts are calculated from database records; free quota may be exceeded with traffic. No tracking before configuration; no historical counts. Approved comments display up to 100 per article. No replies. Review privacy notice and local requirements before launch.

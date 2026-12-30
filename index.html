@@ -2,15 +2,19 @@
 layout: default
 ---
 <section class="hero">
+<div class="hero-copy">
   <p class="eyebrow hero-kicker">A journal of thoughts</p>
   <h1 class="hero-title">Khayaalnama</h1>
   <div class="scripts"><span lang="hi">ख़यालनामा</span><span class="script-separator" aria-hidden="true"></span><span lang="ur" dir="rtl">خیال نامہ</span></div>
   <p class="hero-tagline">On life, longing, and everything within.</p>
   <div class="hero-rule" aria-hidden="true"></div>
   <p class="hero-description">Exploring the human experience through the lenses of philosophy, psychology, and poetry.</p>
-  <p class="hero-categories">Philosophy · Psychology · Poetry</p>
+  <p class="hero-categories"><span>❧ Philosophy</span><span>♥ Psychology</span><span>▤ Poetry</span></p>
   <a class="hero-down" href="#reflections" aria-label="Go to recent reflections">↓</a>
-</section><section id="reflections"><div class="section-head"><h2 class="eyebrow">Recent Reflections</h2><a href="{{ '/essays/' | relative_url }}">All Reflections →</a></div><div id="essay-list">{% assign ordered_posts = site.posts | sort: "khayaal" | reverse %}{% for post in ordered_posts limit:10 %}<article class="entry" data-essay data-number="{{ post.khayaal | escape }}">
+</div>
+<img class="hero-art hero-art-light" src="{{ '/assets/quill-hand-light.webp' | relative_url }}" alt="" width="1100" height="733">
+<img class="hero-art hero-art-dark" src="{{ '/assets/quill-hand.webp' | relative_url }}" alt="" width="1100" height="733">
+</section><section id="reflections"><div class="section-head"><h2 class="eyebrow">Recent Reflections</h2><a href="{{ '/essays/' | relative_url }}">All Reflections →</a></div><div id="essay-list">{% assign ordered_posts = site.posts | sort: "khayaal" | reverse %}{% for post in ordered_posts limit:10 %}<article class="entry" data-essay data-category="{{ post.category | slugify }}" data-number="{{ post.khayaal | escape }}">
   <div class="archive-number"><span>Khayaal</span><strong>{{ post.khayaal }}</strong></div>
-  <div class="archive-entry-body"><p class="eyebrow">{{ post.category }} · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p class="archive-description">{{ post.description }}</p><div class="archive-entry-foot"><div class="eng-summary" data-eng-id="{{ post.khayaal | escape }}" hidden></div><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></div></div>
+  <div class="archive-entry-body"><p class="eyebrow"><span class="category-label">{{ post.category }}</span> · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p class="archive-description">{{ post.description }}</p><div class="archive-entry-foot"><div class="eng-summary" data-eng-id="{{ post.khayaal | escape }}" hidden></div><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></div></div>
 </article>{% endfor %}</div><p class="archive-more"><a href="{{ '/essays/' | relative_url }}">Explore all reflections →</a></p></section>

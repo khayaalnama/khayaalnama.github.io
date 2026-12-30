@@ -4,4 +4,4 @@ url: https://khayaalnama.github.io
 baseurl: ""
 markdown: kramdown
 permalink: /essays/:title/
-exclude: [README.md, Gemfile, Gemfile.lock]
+exclude: [README.md, Gemfile, Gemfile.lock, setup]
