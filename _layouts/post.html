@@ -1,4 +1,4 @@
 ---
 layout: default
 ---
-<article class="reading"><header class="article-head"><a class="eyebrow" href="{{ '/essays/' | relative_url }}">← All Reflections</a><p class="eyebrow">Khayaal {{ page.khayaal }} · {{ page.category }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read (approx.)</p><h1>{{ page.title }}</h1><p class="subtitle">{{ page.description }}</p></header><div class="prose">{{ content }}</div><div class="endmark">❦</div></article>
+<article class="reading"><header class="article-head"><a class="eyebrow" href="{{ '/essays/' | relative_url }}">← All Reflections</a><p class="eyebrow">Khayaal {{ page.khayaal }} · {{ page.category }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read (approx.)</p><h1>{{ page.title }}</h1><p class="subtitle">{{ page.description }}</p></header><div class="prose">{{ content | replace: "English rendering by Khayaalnama (draft)", "English rendering by Khayaalnama" }}</div><div class="endmark">❦</div></article>

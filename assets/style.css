@@ -20,3 +20,28 @@
 #reflections .entry{padding:21px 0}
 #reflections .entry .eyebrow{margin:0 0 10px}
 @media(max-width:550px){.hero{padding:30px 0 24px}.hero .scripts{gap:16px;font-size:21px}.hero>p.hero-categories{font-size:10px;letter-spacing:.13em}.brand{font-size:27px}.hero>p.hero-description{font-size:14px}}
+
+/* Compact reading and archive pages; homepage unchanged. */
+.reading{margin:36px auto 40px}
+.article-head{padding-bottom:24px;margin-bottom:24px}
+.article-head .eyebrow{margin:12px 0 8px}
+.article-head h1{font-size:clamp(32px,4.5vw,46px);line-height:1.2;margin:0 0 16px}
+.article-head .subtitle{margin:0;line-height:1.6}
+.prose{line-height:1.65}
+.prose p{margin:0 0 18px}
+.prose h2{margin:24px 0 12px}
+.prose .verse{margin:24px 0;padding:24px;line-height:1.8}
+.prose .verse p{margin:0 0 12px}
+.prose .verse cite{display:block;line-height:1.5}
+.page-head:has(#search){padding:32px 0 4px}
+.page-head:has(#search) .eyebrow{margin:0 0 8px}
+.page-head:has(#search) h1{margin:0 0 12px;font-size:clamp(36px,5vw,54px)}
+.page-head:has(#search) h1+p{margin:0 0 20px;line-height:1.6}
+#results{margin:8px 0 0;font-size:14px}
+#results:empty{display:none}
+#essay-list{margin-top:0}
+#essay-list .entry{padding:24px 0}
+#essay-list .entry .eyebrow{margin:0 0 8px}
+#essay-list .entry h2{margin:0 0 10px}
+#essay-list .entry p:not(.eyebrow){margin:0 0 14px;line-height:1.6}
+@media(max-width:550px){.reading{margin:24px auto 32px}.prose .verse{padding:16px}.page-head:has(#search){padding-top:24px}#essay-list .entry{padding:20px 0}}
