@@ -13,15 +13,15 @@ In Book II of Plato’s Republic, Glaucon recounts the story of a ring that make
 
 The modern equivalent need not involve magic. It might be the authority to make a decision nobody can challenge, the opportunity to take credit for another person’s work, or the ability to treat someone badly once their approval is no longer useful.
 
-In such moments, reputation and character can come apart. But the distinction is not as clean as we might like. A person who behaves well partly because others expect it may still prevent real harm. Social accountability is valuable precisely because private conviction is not always sufficient.
+In such moments, reputation and character can come apart. But the distinction is not as clean as we might like. A person who behaves well partly because others expect it may still prevent real harm. <button type="button" class="gloss" data-definition="Being answerable to others for one’s actions." data-definition-lang="en">Social accountability</button> is valuable precisely because private <button type="button" class="gloss" data-definition="A firmly held belief." data-definition-lang="en">conviction</button> is not always sufficient.
 
-Aristotle offers another way to think about this in Book II of the Nicomachean Ethics. Character is cultivated through repeated action. We learn to act well by practising good actions, although fully virtuous conduct also involves choosing them knowingly and for their own sake.
+Aristotle offers another way to think about this in Book II of the Nicomachean Ethics. Character is cultivated through repeated action. We learn to act well by practising good actions, although fully <button type="button" class="gloss" data-definition="Morally good in character or conduct." data-definition-lang="en">virtuous</button> conduct also involves choosing them knowingly and for their own sake.
 
-This complicates our suspicion of performed goodness. A child who initially shares because a teacher is watching may eventually discover the pleasure of generosity. An outward discipline can become an inward disposition. It can also remain a performance. Repetition alone does not settle which.
+This complicates our suspicion of performed goodness. A child who initially shares because a teacher is watching may eventually discover the pleasure of generosity. An outward discipline can become an <button type="button" class="gloss" data-definition="An internal tendency to think or act in a certain way." data-definition-lang="en">inward disposition</button>. It can also remain a performance. Repetition alone does not settle which.
 
 The danger begins when we become more concerned with appearing good than with the people our goodness is supposed to serve. We apologise to preserve our image rather than to repair an injury. We defend fairness when it benefits us and discover exceptions when it does not.
 
-Power makes these inconsistencies easier to act upon. It does not merely reveal a fixed character; it changes the pressures, rewards and habits through which character develops. This is why even decent people need institutions that limit their power.
+Power makes these inconsistencies easier to act upon. It does not merely reveal a fixed character; it changes the pressures, rewards and habits through which character develops. This is why even decent people need <button type="button" class="gloss" data-definition="Established systems or organisations that shape conduct." data-definition-lang="en">institutions</button> that limit their power.
 
 There is no need to reject recognition or praise. The wish to be appreciated is human. The more demanding question is whether our concern for another person survives when appreciation is unavailable.
 
