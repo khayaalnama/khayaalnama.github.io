@@ -9,6 +9,12 @@ From a window, the sky can appear to be the whole world. We learn its colours, w
 
 From the sky, that window is almost invisible.
 
+An unattributed verse expresses this reversal with striking simplicity:
+
+<blockquote class="verse"><p lang="hi">जिस खिड़की से मैं पूरा आसमान देखता था<br>उस आसमान से मेरी खिड़की नज़र भी नहीं आती</p><p><em>Jis khidki se main poora aasmaan dekhta tha,<br>Us aasmaan se meri khidki nazar bhi nahin aati.</em></p><p>Through that window I watched the entire sky;<br>From that sky, my window cannot even be seen.</p><cite>— Author unknown · English rendering by Khayaalnama</cite></blockquote>
+
+What makes the image so unsettling is that both views are true. The difference is not in the sky or the window, but in the position from which each is seen.
+
 There is something unsettling about the difference in scale. The same encounter can become a landmark in one life and an incidental memory in another. Neither person necessarily understands the distance between those experiences.
 
 We remember a sentence spoken on an ordinary afternoon. Years later, we can recall its tone, the light in the room, the exact moment at which it made us feel understood. The person who spoke it may remember nothing of the afternoon at all.

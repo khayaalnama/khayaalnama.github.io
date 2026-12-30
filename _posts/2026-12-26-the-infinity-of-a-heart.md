@@ -21,6 +21,12 @@ Nor must a new love reproduce the old one. The person who comes later encounters
 
 We sometimes romanticise permanent suffering because it seems to testify to permanent devotion. Yet suffering is an unreliable witness. A person can remain miserable out of habit, fear or wounded pride; another can recover without having loved any less sincerely.
 
+The old romances often make destruction the final proof of devotion. Waseem Barelvi looks at that tradition with a more ambiguous eye:
+
+<blockquote class="verse"><p lang="hi">वो दिन गए कि मोहब्बत थी <button type="button" class="gloss" data-definition="जीवन को दाँव पर लगाना" data-definition-lang="hi">जान की बाज़ी</button><br>किसी से अब कोई बिछड़े तो मर नहीं जाता</p><p><em>Woh din gaye ki mohabbat thi jaan ki baazi,<br>Kisi se ab koi bichhde to mar nahin jaata.</em></p><p>Gone are the days when love was a wager of life;<br>Parting from someone need not mean dying.</p><cite>— <a href="https://rekhta.org/couplets/vo-din-gae-ki-mohabbat-thii-jaan-kii-baazii-waseem-barelvi-couplets">Waseem Barelvi</a> · English rendering by Khayaalnama</cite></blockquote>
+
+Read as a lament or as a challenge to that ideal, the verse leaves us with a question: why should the ability to survive a separation count against the sincerity of our love?
+
 There is a quieter fidelity available to us: to remember what was beautiful without rewriting what was painful, and to let the present have a character of its own.
 
 The heart does not need to forget its history in order to have a future. The past was real. So is the hand we are holding now.

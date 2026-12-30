@@ -21,6 +21,12 @@ There is no shame in having wanted more. Mutual affection is a reasonable hope. 
 
 Leaving then involves two losses: the person as they were, and the person we believed they might become with us. The second can be harder to mourn because it has no history against which to test our imagination. An unlived future can remain perfect indefinitely.
 
+There is a particular helplessness in the following couplet: the departure has already happened, but the heart has not caught up with the decision.
+
+<blockquote class="verse"><p lang="hi">उठने को उठ तो आए तिरे <button type="button" class="gloss" data-definition="दहलीज़ या दरवाज़ा" data-definition-lang="hi">आस्ताँ</button> से हम<br>अब सोचते हैं लाएँगे तुझ-सा कहाँ से हम</p><p><em>Uthne ko uth to aaye tire aastaan se hum,<br>Ab sochte hain laayenge tujh-sa kahaan se hum.</em></p><p>I did rise and leave your threshold;<br>Now I wonder where I will find another like you.</p><cite>— Attributed to Majrooh Sultanpuri (unverified) · English rendering by Khayaalnama</cite></blockquote>
+
+The question of finding another like them may have no satisfactory answer. We need not find a replacement for a person in order to begin living beyond their absence.
+
 Even after a decision has been made, habits linger. We see something amusing and instinctively think of sending it. We hear good news and briefly forget that the person is no longer the one we tell. The mind has accepted a fact that ordinary life is still learning.
 
 One day, however, we discover that an evening has passed without waiting for anything. It is a modest event. No revelation announces it. We may even feel guilty for the relief, as though pain had been the last remaining proof of our sincerity.
