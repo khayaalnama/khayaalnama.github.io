@@ -76,3 +76,6 @@ main.shell{min-height:65vh}
 @media(max-width:550px){.shell{border-inline:0;box-shadow:none}.hero{padding:24px 0 20px}.hero .scripts{margin:8px 0 10px}.hero-rule{margin:13px auto}.hero>p.hero-categories,.hero-down{margin-top:14px}}
 
 .footer.shell{margin-top:0;padding-top:32px}
+
+/* Archive pagination */
+.archive-more{text-align:center;margin:24px 0;font-size:15px}.archive-pagination{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:24px 0 10px}.archive-pagination button{width:auto;height:auto;min-width:36px;border-radius:4px;padding:8px 12px;font:14px/1.4 system-ui;color:var(--accent)}.archive-pagination button[aria-current=page]{background:var(--accent);color:var(--bg);border-color:var(--accent)}.archive-pagination button:disabled{opacity:.45;cursor:default}.archive-count{text-align:center;font-size:13px;color:var(--muted);margin:12px 0 24px}
