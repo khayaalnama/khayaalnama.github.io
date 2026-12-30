@@ -3,6 +3,14 @@ layout: default
 title: Reflections
 permalink: /essays/
 ---
-<section class="page-head"><p class="eyebrow">The journal</p><h1>Reflections</h1><p>Thoughts on being human.</p><label for="search">Search Reflections</label><input id="search" type="search" placeholder="Search by title or theme"><p id="results" role="status"></p></section><div id="essay-list">{% assign ordered_posts = site.posts | sort: "khayaal" | reverse %}{% for post in ordered_posts %}<article class="entry" data-essay data-number="{{ post.khayaal | escape }}"><p class="eyebrow">Khayaal {{ post.khayaal }} · {{ post.category }} · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description }}</p><div class="eng-summary" data-eng-id="{{ post.khayaal | escape }}" hidden></div><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></article>{% endfor %}</div>
-
+<section class="page-head archive-head">
+  <div class="archive-intro"><p class="eyebrow">The journal</p><h1>Reflections</h1><p>Thoughts on being human.</p></div>
+  <div class="archive-search"><label for="search">Search Reflections</label><div class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search by title or theme"></div><p id="results" role="status"></p></div>
+</section>
+<div class="archive-heading"><span>THE COLLECTION</span><span>Latest first</span></div>
+<div id="essay-list">{% assign ordered_posts = site.posts | sort: "khayaal" | reverse %}{% for post in ordered_posts %}
+<article class="entry" data-essay data-number="{{ post.khayaal | escape }}">
+  <div class="archive-number"><span>Khayaal</span><strong>{{ post.khayaal }}</strong></div>
+  <div class="archive-entry-body"><p class="eyebrow">{{ post.category }} · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p class="archive-description">{{ post.description }}</p><div class="archive-entry-foot"><div class="eng-summary" data-eng-id="{{ post.khayaal | escape }}" hidden></div><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></div></div>
+</article>{% endfor %}</div>
 <nav id="archive-pagination" class="archive-pagination" aria-label="Reflections pages" hidden></nav><p id="archive-count" class="archive-count" aria-live="polite"></p>

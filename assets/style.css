@@ -85,3 +85,68 @@ main.shell{min-height:65vh}
 /* Compact, transparent engagement controls */
 .eng-summary,.eng-controls{display:flex;align-items:center;flex-wrap:wrap;gap:14px;background:transparent;border:0;box-shadow:none;color:var(--category-ink,var(--accent));font:13px/1.5 system-ui,sans-serif}
 .eng-summary[hidden],.eng-panel[hidden]{display:none}.eng-summary{margin:8px 0}.article-head .eng-summary{justify-content:center}.eng-controls{justify-content:center;gap:16px;margin:8px 0 18px}.eng-panel>h2:first-child{text-align:center;font-size:17px;font-weight:400}.eng-metric,.eng-heart{display:inline-flex;align-items:center;gap:5px;color:inherit;text-decoration:none;white-space:nowrap}.eng-icon{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}.eng-controls .eng-icon{width:19px;height:19px}.eng-controls button{background:transparent;border:0;box-shadow:none;width:auto;height:auto;min-width:0;padding:5px 2px;border-radius:0;color:inherit;font:inherit;cursor:pointer}.eng-controls button:focus-visible,.eng-metric:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.eng-stars{display:flex;gap:2px;margin:0;color:#9a7951}.eng-icon.star{color:#9a7951}.eng-stars .is-rated .eng-icon{fill:#b39458;stroke:#9a7951}.eng-heart.is-liked .eng-icon{fill:#b83c4d;stroke:#b83c4d}.eng-heart.pop .eng-icon{animation:kh-heartbeat .4s ease}.eng-controls .eng-stars{border-inline:1px solid var(--line);padding-inline:10px}.eng-form input,.eng-form textarea{background:transparent}.eng-form textarea{min-height:70px}.eng-panel .eng-form label{margin:8px 0}.eng-panel .eng-button{background:transparent}html[data-theme=dark] .eng-heart.is-liked .eng-icon{fill:#ef7885;stroke:#ef7885}html[data-theme=dark] .eng-icon.star{color:#d1b27b}@keyframes kh-heartbeat{0%,100%{transform:scale(1)}40%{transform:scale(1.3)}70%{transform:scale(.95)}}@media(prefers-reduced-motion:reduce){.eng-heart.pop .eng-icon{animation:none}}
+
+/* Editorial archive and layered dark canvas */
+html[data-theme=dark]{--bg:#292a26;--outer-edge:#111310;--outer-inner:#1b1e19;--canvas-border:#53574a;--line:#505347;--paper:#34362f}
+html[data-theme=dark] .nav.shell{background:#20221e;border-bottom-color:#646956}
+html[data-theme=dark] .footer.shell{background:#20221e}
+html[data-theme=dark] .shell{box-shadow:0 0 36px #0003}
+.page-head.archive-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px, .8fr);align-items:end;gap:24px;padding:34px 0 28px}
+.archive-head h1{font-size:clamp(36px,5vw,48px)!important;letter-spacing:-.045em}
+.page-head.archive-head h1+p{margin:0;color:var(--muted);font-style:italic;font-size:17px}
+.archive-search label{font-size:12px;color:var(--muted)}
+.search-wrap{position:relative;color:var(--accent)}
+.search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;pointer-events:none}
+.search-wrap input{padding:11px 12px 11px 37px;background:transparent;border-radius:3px;font-size:13px;max-width:none}
+.archive-heading{display:flex;justify-content:space-between;align-items:center;border-block:1px solid var(--line);padding:10px 0;color:var(--muted);font:11px/1.5 system-ui;letter-spacing:.12em}
+.archive-heading span:last-child{letter-spacing:0;font-style:italic}
+#essay-list .entry{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px;padding:24px 0;align-items:start}
+.archive-number{border-right:1px solid var(--line);padding:4px 12px 5px 0;color:var(--accent);display:flex;flex-direction:column;gap:2px}
+.archive-number span{font:10px/1.5 system-ui;letter-spacing:.12em;text-transform:uppercase}
+.archive-number strong{font:400 29px/1.15 Georgia,serif;font-variant-numeric:tabular-nums}
+#essay-list .entry h2{font-size:clamp(23px,3.3vw,30px);margin:0 0 6px;line-height:1.25}
+#essay-list .entry h2 a{text-decoration:none}
+#essay-list .entry h2 a:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px}
+#essay-list .entry .eyebrow{font-size:10px;margin:0 0 7px;letter-spacing:.12em}
+#essay-list .entry .archive-description{font-size:16px;margin:0 0 12px;line-height:1.55}
+.archive-entry-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.archive-entry-foot .eng-summary{margin:0}
+.archive-entry-foot .read{margin-left:auto;text-decoration:none;font-size:12px;white-space:nowrap}
+.archive-entry-foot .read:hover{text-decoration:underline}
+@media(max-width:600px){.page-head.archive-head{grid-template-columns:1fr;gap:18px;padding:24px 0 20px}#essay-list .entry{grid-template-columns:49px minmax(0,1fr);gap:12px;padding:20px 0}.archive-number{padding-right:7px}.archive-number span{font-size:8px}.archive-number strong{font-size:23px}.archive-entry-foot .read{margin-left:0}.archive-entry-foot .eng-summary{gap:9px}#essay-list .entry .archive-description{font-size:15px}}
+
+/* Unified final editorial system */
+html[data-theme=dark]{--bg:#292923;--ink:#e9e1d2;--muted:#beb5a5;--accent:#b1b99f;--category-ink:#a5ae94;--outer-edge:#131410;--outer-inner:#1b1c17;--canvas-border:#535548;--line:#494a3e;--paper:#33342c}
+html[data-theme=dark] .nav.shell,html[data-theme=dark] .footer.shell{background:#1c1e19;border-color:#535548}
+html[data-theme=dark] .search-wrap input{background:#24251f}
+.nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:var(--accent)}
+.eyebrow{word-spacing:.16em;letter-spacing:.14em}
+.page-head.archive-head{padding:34px 0 25px;gap:24px}
+.archive-head h1,.about-head h1{font-family:Lora,Georgia,serif;font-weight:400;font-size:clamp(30px,5vw,44px)!important;line-height:1.25;letter-spacing:-.035em;max-width:100%;overflow-wrap:normal;white-space:normal}
+.archive-intro .eyebrow,.about-head .eyebrow{font-weight:400;letter-spacing:.22em;word-spacing:.22em}
+#essay-list .entry,#reflections #essay-list .entry{grid-template-columns:88px minmax(0,1fr);gap:22px;padding:25px 0}
+.archive-number{align-items:center;padding:3px 12px 8px 0;min-width:0;gap:5px}
+.archive-number span{white-space:nowrap;font:400 10px/1.5 system-ui,sans-serif;letter-spacing:.09em}
+.archive-number strong{font:400 32px/1.15 Lora,Georgia,serif}
+.archive-number::after{content:'';width:20px;height:1px;background:var(--accent);opacity:.6;margin-top:4px}
+.archive-entry-body{min-width:0}
+#essay-list .entry h2{font-family:Lora,Georgia,serif;font-weight:400;font-size:clamp(20px,3vw,28px);line-height:1.35;overflow-wrap:break-word}
+#essay-list .entry .eyebrow{font-weight:400;letter-spacing:.12em}
+#essay-list .entry .archive-description{font-size:16px;line-height:1.6;margin:0 0 10px}
+.archive-entry-foot .read{font-family:Lora,Georgia,serif;font-style:italic;transition:color .2s,transform .2s}
+.archive-entry-foot .read:hover{transform:translateX(3px)}
+#essay-list .entry h2 a{transition:color .2s}
+.about-head{text-align:center;padding:38px 0 18px}
+.about-head h1{margin:12px auto;max-width:100%;text-wrap:balance}
+.about-subtitle{font-style:italic;color:var(--muted);font-size:17px;margin:0 auto;max-width:560px}
+.about-body,.about-lenses,.about-end{max-width:660px;margin:0 auto}
+.about-body{font-size:18px;line-height:1.8}
+.about-lenses{border-block:1px solid var(--line);padding:20px 0;margin:24px auto}
+.lens{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:12px 0}
+.lens>span{font:400 25px/1.4 Lora,Georgia,serif;color:var(--accent)}
+.lens h3{font:400 21px/1.4 Lora,Georgia,serif;margin:0 0 4px}
+.lens p{font-size:16px;color:var(--muted);margin:0;line-height:1.6}
+.about-end{text-align:center;padding:0 0 30px;color:var(--muted);font-style:italic}
+.about-end .endmark{margin:12px 0}
+@media(max-width:600px){#essay-list .entry,#reflections #essay-list .entry{grid-template-columns:66px minmax(0,1fr);gap:12px;padding:20px 0}.archive-number{padding-right:8px}.archive-number span{font-size:9px;letter-spacing:.04em}.archive-number strong{font-size:25px}.page-head.archive-head{padding:24px 0 20px;gap:16px}.about-head{padding:26px 0 12px}.about-body{font-size:17px}.archive-entry-foot .read{margin-left:0}.archive-entry-foot .eng-summary{gap:9px}}
+@media(prefers-reduced-motion:reduce){.archive-entry-foot .read,#essay-list .entry h2 a{transition:none}.archive-entry-foot .read:hover{transform:none}}
