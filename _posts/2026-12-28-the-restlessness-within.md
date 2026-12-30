@@ -13,11 +13,11 @@ You reached for your phone. Opened an application. Closed it. Opened another.
 
 Perhaps you were simply looking for something to occupy the silence.
 
-Restlessness can arise for many reasons — stress, uncertainty, habit, or uncomfortable thoughts. Sometimes we become so accustomed to stimulation that an uneventful moment begins to feel incomplete.
+Restlessness can arise for many reasons — stress, uncertainty, habit, or uncomfortable thoughts. Sometimes we become so accustomed to <button type="button" class="gloss" data-definition="Input or activity that keeps the mind engaged." data-definition-lang="en">stimulation</button> that an uneventful moment begins to feel incomplete.
 
 Ghalib gave words to the bewilderment of an unsettled heart:
 
-<blockquote class="verse"><p lang="hi">दिल-ए-नादाँ तुझे हुआ क्या है<br>आख़िर इस दर्द की दवा क्या है</p><p><em>Dil-e-naadaan tujhe hua kya hai,<br>Aakhir is dard ki dawa kya hai.</em></p><p>O innocent heart, what has happened to you?<br>What, after all, is the remedy for this pain?</p><cite>— Mirza Ghalib · English rendering by Khayaalnama (draft)</cite></blockquote>
+<blockquote class="verse"><p lang="hi"><button type="button" class="gloss" data-definition="भोला या अनजान हृदय" data-definition-lang="hi">दिल-ए-नादाँ</button> तुझे हुआ क्या है<br>आख़िर इस दर्द की दवा क्या है</p><p><em>Dil-e-naadaan tujhe hua kya hai,<br>Aakhir is dard ki dawa kya hai.</em></p><p>O innocent heart, what has happened to you?<br>What, after all, is the remedy for this pain?</p><cite>— Mirza Ghalib · English rendering by Khayaalnama</cite></blockquote>
 
 These lines acknowledge the confusion of feeling something we cannot fully explain.
 

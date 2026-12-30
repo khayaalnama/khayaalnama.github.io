@@ -45,3 +45,17 @@
 #essay-list .entry h2{margin:0 0 10px}
 #essay-list .entry p:not(.eyebrow){margin:0 0 14px;line-height:1.6}
 @media(max-width:550px){.reading{margin:24px auto 32px}.prose .verse{padding:16px}.page-head:has(#search){padding-top:24px}#essay-list .entry{padding:20px 0}}
+
+/* Inline glossary: overlay only, no extra line spacing. */
+.prose p{margin-bottom:14px}.prose .verse{margin:20px 0;padding:20px;line-height:1.75}.prose .verse p{margin-bottom:9px}
+.prose .gloss{display:inline;width:auto;height:auto;padding:0;margin:0;border:0;border-radius:0;background:none;color:var(--accent);font:inherit;line-height:inherit;vertical-align:baseline;text-decoration:underline dotted;text-underline-offset:.18em;cursor:help;white-space:normal}
+.gloss-popup{position:fixed;z-index:1000;max-width:min(290px,calc(100vw - 24px));padding:10px 13px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 4px 18px #0002;font:14px/1.55 Lora,Georgia,serif;pointer-events:none;overflow-wrap:anywhere}.gloss-popup[lang=hi]{font-family:'Noto Serif Devanagari',serif}
+@media(max-width:550px){.prose .verse{padding:14px}}
+
+/* Final compact poetry format — shared by every reflection. */
+.prose .verse{margin:20px 0;padding:20px 14px;text-align:center;border-radius:4px;line-height:1.5;overflow-wrap:break-word}
+.prose .verse p{margin:0;font-size:1em;line-height:1.5;text-align:center}
+.prose .verse p[lang=hi]{line-height:1.6}
+.prose .verse p+p{margin-top:12px}
+.prose .verse cite{display:block;margin:12px 0 0;font-size:.78em;line-height:1.5;font-style:normal;text-align:center;color:var(--muted)}
+@media(max-width:550px){.prose .verse{padding:14px 12px}}

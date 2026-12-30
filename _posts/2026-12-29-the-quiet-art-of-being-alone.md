@@ -9,13 +9,13 @@ There is a difference between having no one beside you and feeling that no one i
 
 One is a circumstance. The other is an emotion.
 
-Solitude and loneliness can look the same from the outside. An empty room, a quiet evening, a person sitting alone. But loneliness is a painful feeling of disconnection, while chosen solitude can offer space to reconnect with ourselves.
+<button type="button" class="gloss" data-definition="Being alone, often by choice, without necessarily feeling lonely." data-definition-lang="en">Solitude</button> and loneliness can look the same from the outside. An empty room, a quiet evening, a person sitting alone. But loneliness is a painful feeling of disconnection, while chosen solitude can offer space to reconnect with ourselves.
 
 Without the familiar noise of everyday life, we may notice questions and memories we have been avoiding.
 
 Ghalib once imagined a place far removed from the demands of human company:
 
-<blockquote class="verse"><p lang="hi">रहिए अब ऐसी जगह चल कर जहाँ कोई न हो<br>हम-सुख़न कोई न हो और हम-ज़बाँ कोई न हो</p><p><em>Rahiye ab aisi jagah chal kar jahaan koi na ho,<br>Ham-sukhan koi na ho aur ham-zabaan koi na ho.</em></p><p>Let us go and live somewhere where there is no one;<br>No companion in conversation, no one who shares our tongue.</p><cite>— Mirza Ghalib · English rendering by Khayaalnama (draft)</cite></blockquote>
+<blockquote class="verse"><p lang="hi">रहिए अब ऐसी जगह चल कर जहाँ कोई न हो<br><button type="button" class="gloss" data-definition="बातचीत का साथी" data-definition-lang="hi">हम-सुख़न</button> कोई न हो और <button type="button" class="gloss" data-definition="एक ही भाषा बोलने वाला साथी" data-definition-lang="hi">हम-ज़बाँ</button> कोई न हो</p><p><em>Rahiye ab aisi jagah chal kar jahaan koi na ho,<br>Ham-sukhan koi na ho aur ham-zabaan koi na ho.</em></p><p>Let us go and live somewhere where there is no one;<br>No companion in conversation, no one who shares our tongue.</p><cite>— Mirza Ghalib · English rendering by Khayaalnama</cite></blockquote>
 
 There is both weariness and longing in these words. A desire to exist somewhere without having to explain oneself.
 
