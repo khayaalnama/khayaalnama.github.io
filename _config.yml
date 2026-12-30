@@ -1,0 +1,7 @@
+title: Khayaalnama
+description: On life, longing, and everything within.
+url: https://khayaalnama.github.io
+baseurl: ""
+markdown: kramdown
+permalink: /essays/:title/
+exclude: [README.md, Gemfile, Gemfile.lock]

@@ -1,0 +1,6 @@
+---
+layout: default
+title: Reflections
+permalink: /essays/
+---
+<section class="page-head"><p class="eyebrow">The journal</p><h1>Reflections</h1><p>Thoughts on being human.</p><label for="search">Search Reflections</label><input id="search" type="search" placeholder="Search by title or theme"><p id="results" role="status"></p></section><div id="essay-list">{% for post in site.posts %}<article class="entry" data-essay><p class="eyebrow">Khayaal {{ post.khayaal }} · {{ post.category }} · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description }}</p><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></article>{% endfor %}</div>
