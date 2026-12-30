@@ -1,4 +1,13 @@
 ---
 layout: default
 ---
-<section class="hero"><p class="eyebrow">A journal of thoughts</p><div class="scripts"><span lang="hi">ख़यालनामा</span><span lang="ur" dir="rtl">خیال نامہ</span></div><h1>On life, longing,<br><em>and everything within.</em></h1><p>Exploring the human experience through philosophy, psychology and poetry.</p><span class="ornament">— ❦ —</span></section><section><div class="section-head"><h2 class="eyebrow">Recent Reflections</h2><a href="{{ '/essays/' | relative_url }}">All Reflections →</a></div><div id="essay-list">{% for post in site.posts %}<article class="entry" data-essay><p class="eyebrow">Khayaal {{ post.khayaal }} · {{ post.category }} · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description }}</p><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></article>{% endfor %}</div></section>
+<section class="hero">
+  <p class="eyebrow hero-kicker">A journal of thoughts</p>
+  <h1 class="hero-title">Khayaalnama</h1>
+  <div class="scripts"><span lang="hi">ख़यालनामा</span><span class="script-separator" aria-hidden="true"></span><span lang="ur" dir="rtl">خیال نامہ</span></div>
+  <p class="hero-tagline">On life, longing, and everything within.</p>
+  <div class="hero-rule" aria-hidden="true"></div>
+  <p class="hero-description">Exploring the human experience through philosophy, psychology and poetry</p>
+  <p class="hero-categories">Philosophy · Psychology · Poetry</p>
+  <a class="hero-down" href="#reflections" aria-label="Go to recent reflections">↓</a>
+</section><section id="reflections"><div class="section-head"><h2 class="eyebrow">Recent Reflections</h2><a href="{{ '/essays/' | relative_url }}">All Reflections →</a></div><div id="essay-list">{% for post in site.posts %}<article class="entry" data-essay><p class="eyebrow">Khayaal {{ post.khayaal }} · {{ post.category }} · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description }}</p><a class="read" href="{{ post.url | relative_url }}">Read Khayaal →</a></article>{% endfor %}</div></section>
