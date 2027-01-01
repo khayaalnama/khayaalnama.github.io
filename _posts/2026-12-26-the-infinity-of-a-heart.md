@@ -5,30 +5,78 @@ title: "The Infinity of a Heart"
 description: "On remembering one love while discovering another."
 category: "Love & Philosophy"
 ---
-There is a peculiar guilt in discovering that life can be beautiful again. Someone once occupied the centre of our world, and now another person makes us laugh in a way we had almost forgotten. The laughter is innocent; the guilt arrives afterwards.
+<p>There is a <button type="button" class="gloss" data-definition="Strange&#32;or&#32;unexpected,&#32;in&#32;a&#32;way&#32;that’s&#32;hard&#32;to&#32;explain.">peculiar</button> <button type="button" class="gloss" data-definition="The&#32;uneasy&#32;feeling&#32;that&#32;one&#32;has&#32;done&#32;something&#32;wrong.">guilt</button> in discovering that life can be beautiful again.</p>
 
-We wonder whether the new happiness has exposed something false about the old one. If we can love again, did we ever love as deeply as we believed?
+<p>Someone who was once a stranger begins to matter to us. We look forward to talking to them, enjoy their company and find ourselves smiling at things we had almost forgotten could make us happy.</p>
 
-This question assumes that love is a <button type="button" class="gloss" data-definition="Something available only in a limited amount." data-definition-lang="en">finite possession</button>, something transferred from one person to another. But a life is not an account book. The affection we feel for a friend does not necessarily diminish our affection for a sibling. Why must the history of romantic love be governed by a different arithmetic?
+<p>And somewhere <button type="button" class="gloss" data-definition="In&#32;the&#32;middle&#32;of.">amidst</button> this <button type="button" class="gloss" data-definition="Recently&#32;discovered&#32;or&#32;experienced.">newfound</button> happiness, a familiar question arises.</p>
 
-Mathematics offers an unusual analogy. The <button type="button" class="gloss" data-definition="A theorem in set theory about rearranging abstract pieces of a ball into two balls of the original size." data-definition-lang="en">Banach–Tarski theorem</button> describes how a mathematical ball can be partitioned into finitely many sets and rearranged into two balls of the original size. It concerns abstract sets, not physical matter. Its relevance here is only <button type="button" class="gloss" data-definition="Used as an analogy rather than a literal explanation." data-definition-lang="en">metaphorical</button>: familiar intuitions about quantity do not always survive a change of subject.
+<p><em>If we could fall in love again, did we ever truly love the person we once thought we could never live without?</em></p>
 
-Love, too, resists being measured as though it were a substance. What we can give, however, is limited. Time, attention and the promises we make are not infinite. A person may carry affection for someone absent while still owing honesty to someone present.
+<p>And almost immediately, another question follows.</p>
 
-The distinction matters. Remembering a former love is different from secretly asking a new partner to compete with it. Memory can be a room in which we occasionally sit; it need not become the house in which someone else is expected to live.
+<p><em>If we still remember someone from our past, are we being entirely honest about our feelings for someone new?</em></p>
 
-Nor must a new love reproduce the old one. The person who comes later encounters a different version of us, shaped in part by the very relationship that ended. To expect the same tenderness in the same form is to deny both people their individuality.
+<p>Why does the existence of one emotion make us question the <button type="button" class="gloss" data-definition="Genuineness&#32;of&#32;feeling.">sincerity</button> of another?</p>
 
-We sometimes romanticise permanent suffering because it seems to testify to permanent <button type="button" class="gloss" data-definition="Deep and enduring commitment." data-definition-lang="en">devotion</button>. Yet suffering is an unreliable witness. A person can remain miserable out of habit, fear or wounded pride; another can recover without having loved any less sincerely.
+<p>We speak of giving someone our entire heart. Perhaps we take the expression a little too <button type="button" class="gloss" data-definition="In&#32;the&#32;exact&#32;sense&#32;of&#32;the&#32;words.">literally</button>.</p>
 
-The old romances often make destruction the final proof of devotion. Waseem Barelvi looks at that tradition with a more <button type="button" class="gloss" data-definition="Open to more than one interpretation." data-definition-lang="en">ambiguous</button> eye:
+<p>After all, if we gave someone our whole heart once, what remains for anyone else?</p>
 
-<blockquote class="verse"><p lang="hi">वो दिन गए कि मोहब्बत थी <button type="button" class="gloss" data-definition="जीवन को दाँव पर लगाना" data-definition-lang="hi">जान की बाज़ी</button><br>किसी से अब कोई बिछड़े तो मर नहीं जाता</p><p><em>Woh din gaye ki mohabbat thi jaan ki baazi,<br>Kisi se ab koi bichhde to mar nahin jaata.</em></p><p>Gone are the days when love was a wager of life;<br>Parting from someone need not mean dying.</p><cite>— <a href="https://rekhta.org/couplets/vo-din-gae-ki-mohabbat-thii-jaan-kii-baazii-waseem-barelvi-couplets">Waseem Barelvi</a> · English rendering by Khayaalnama</cite></blockquote>
+<p>Mathematics offers an unusual <button type="button" class="gloss" data-definition="A&#32;way&#32;of&#32;explaining&#32;one&#32;idea&#32;through&#32;the&#32;image&#32;of&#32;another.">metaphor</button>.</p>
 
-Read as a lament or as a challenge to that ideal, the verse leaves us with a question: why should the ability to survive a separation count against the sincerity of our love?
+<p>In the <em><button type="button" class="gloss" data-definition="A&#32;theorem&#32;in&#32;set&#32;theory&#32;about&#32;rearranging&#32;abstract&#32;pieces&#32;of&#32;a&#32;ball&#32;into&#32;two&#32;balls&#32;of&#32;the&#32;original&#32;size.">Banach–Tarski paradox</button></em>, a mathematical ball can be divided into a <button type="button" class="gloss" data-definition="Limited&#32;in&#32;number&#32;or&#32;amount.">finite</button> number of sets and rearranged into two balls, each the size of the original. The pieces are <button type="button" class="gloss" data-definition="Collections&#32;of&#32;mathematical&#32;objects,&#32;such&#32;as&#32;points&#32;in&#32;space.">abstract sets</button> of points. No physical ball can be cut this way.</p>
 
-There is a quieter <button type="button" class="gloss" data-definition="Faithfulness or loyalty." data-definition-lang="en">fidelity</button> available to us: to remember what was beautiful without rewriting what was painful, and to let the present have a character of its own.
+<p>Perhaps the human heart possesses a similar freedom from the ordinary <button type="button" class="gloss" data-definition="Here,&#32;the&#32;rules&#32;we&#32;use&#32;to&#32;count&#32;or&#32;measure&#32;things.">arithmetic</button> of things.</p>
 
-The heart does not need to forget its history in order to have a future. The past was real. So is the hand we are holding now.
+<p>When we say we loved someone <em><button type="button" class="gloss" data-definition="With&#32;complete&#32;sincerity&#32;and&#32;commitment.">wholeheartedly</button></em>, we are describing how sincerely we loved them.</p>
 
-<small>Further reading: <a href="https://math.hmc.edu/funfacts/banach-tarski-paradox/">Banach–Tarski paradox — Harvey Mudd College</a> (mathematical background).</small>
+<p>Why should that tell us how many times we are capable of loving?</p>
+
+<p>Abbas Tabish draws a beautiful <button type="button" class="gloss" data-definition="A&#32;difference&#32;between&#32;two&#32;ideas.">distinction</button> between the <button type="button" class="gloss" data-definition="Something&#32;happening&#32;again.">recurrence</button> of love and the uniqueness of the person we love.</p>
+
+<blockquote class="verse"><p lang="hi"><button type="button" class="gloss" data-definition="एक।" data-definition-lang="hi">इक</button> मोहब्बत तो कई बार भी हो सकती है<br>एक ही <button type="button" class="gloss" data-definition="व्यक्ति,&#32;इंसान।" data-definition-lang="hi">शख़्स</button> कई बार नहीं हो सकता</p><cite>— <a href="https://www.rekhta.org/ghazals/jo-bhii-min-jumla-e-ashjaar-nahiin-ho-saktaa-abbas-tabish-ghazals?lang=hi">अब्बास ताबिश</a></cite><p><em>Ik mohabbat toh kai baar bhi ho sakti hai,<br>Ek hi shakhs kai baar nahin ho sakta.</em></p><p>Love may happen many times,<br>But the same person cannot happen twice.</p></blockquote>
+
+<p>There is a difference between falling in love again and finding a replacement for someone.</p>
+
+<p>The conversations are different. The silences are different. Even the things that make us happy may no longer be the same.</p>
+
+<p>And neither are we.</p>
+
+<p>The person who falls in love today has been shaped, in part, by the very relationship that ended.</p>
+
+<p>Many of us grew up with the stories of Majnu and Farhad. There is something deeply moving about a <button type="button" class="gloss" data-definition="Deep&#32;and&#32;enduring&#32;commitment.">devotion</button> that survives even the certainty of never being together.</p>
+
+<p>But in our admiration for <button type="button" class="gloss" data-definition="Continuing&#32;forever.">eternal</button> devotion, we sometimes begin to <button type="button" class="gloss" data-definition="See&#32;something&#32;as&#32;more&#32;beautiful&#32;or&#32;admirable&#32;than&#32;it&#32;really&#32;is.">romanticise</button> the suffering that accompanies it.</p>
+
+<p>We begin to measure the depth of someone’s love by their inability to move on.</p>
+
+<p>There is a curious <button type="button" class="gloss" data-definition="The&#32;possibility&#32;of&#32;more&#32;than&#32;one&#32;interpretation.">ambiguity</button> in Waseem Barelvi’s words.</p>
+
+<blockquote class="verse"><p lang="hi">वो दिन गए कि मोहब्बत थी <button type="button" class="gloss" data-definition="जीवन&#32;को&#32;दाँव&#32;पर&#32;लगाना" data-definition-lang="hi">जान की बाज़ी</button><br>किसी से अब कोई <button type="button" class="gloss" data-definition="किसी&#32;अपने&#32;से&#32;अलग&#32;हो&#32;जाए।" data-definition-lang="hi">बिछड़े</button> तो मर नहीं जाता</p><cite>— <a href="https://www.rekhta.org/couplets/vo-din-gae-ki-mohabbat-thii-jaan-kii-baazii-waseem-barelvi-couplets-1?lang=hi">वसीम बरेलवी</a></cite><p><em>Woh din gaye ki mohabbat thi jaan ki baazi,<br>Kisi se ab koi bichhde toh mar nahin jaata.</em></p><p>Gone are the days when love meant staking one's life.<br>Today, separation no longer means the end of life.</p></blockquote>
+
+<p>Is there a hint of regret in these words, or perhaps a little relief?</p>
+
+<p>Are we becoming less capable of loving deeply, or are we gradually learning that life can continue despite loving deeply?</p>
+
+<p>We can miss someone without wishing to return to them. A familiar expression makes us smile because we remember exactly how they used to say it.</p>
+
+<p>We can wish them well and still be happy with the person beside us.</p>
+
+<p>Our capacity for <button type="button" class="gloss" data-definition="Warmth&#32;or&#32;tenderness&#32;towards&#32;someone.">affection</button> may be difficult to measure. Our time, however, is limited, and the <button type="button" class="gloss" data-definition="Promises&#32;or&#32;responsibilities&#32;towards&#32;others.">commitments</button> we make are real. The person beside us deserves to be loved for who they are, without being constantly compared with someone they have never met.</p>
+
+<p>There is nothing dishonest about carrying a memory.</p>
+
+<p>The dishonesty begins when we make someone else <button type="button" class="gloss" data-definition="Without&#32;being&#32;aware&#32;of&#32;it.">unknowingly</button> compete with it.</p>
+
+<p>A song can remind us of someone we once loved without making what we feel today any less <button type="button" class="gloss" data-definition="Real&#32;and&#32;sincere.">genuine</button>.</p>
+
+<p><strong>The heart does not need to forget its history in order to have a future.</strong></p>
+
+<p>The past was real.</p>
+
+<p>So is the hand we are holding now.</p>
+
+<p><em>Why must we forget someone we once loved to prove that we truly love someone else?</em></p>
+
+<small>Further reading · <a href="https://math.hmc.edu/funfacts/banach-tarski-paradox/">Harvey Mudd College, Banach–Tarski Paradox</a></small>

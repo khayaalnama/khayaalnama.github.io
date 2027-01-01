@@ -5,34 +5,72 @@ title: "The Things We Leave Behind"
 description: "On grieving the future we imagined."
 category: "Human emotions"
 ---
-The first thing we lose is not always the person. Sometimes it is the ordinary future we had arranged around them: the message we expected at night, the story we were saving for the weekend, the small certainty of being someone’s first thought.
+<p>How do we miss something that never happened?</p>
 
-When affection becomes uncertain, we often become more attentive to it. A brief reply acquires enormous significance. A silence becomes something to interpret. We begin to live not quite in the relationship, but in <button type="button" class="gloss" data-definition="Expectation of something that may happen." data-definition-lang="en">anticipation</button> of its next sign of life.
+<p>A place we had planned to visit together. A conversation we thought we would have someday. A home we had imagined sharing. An ordinary Sunday morning, years from now, in each other’s company.</p>
 
-At first, we <button type="button" class="gloss" data-definition="Adjust our behaviour to another person’s needs." data-definition-lang="en">accommodate</button>. Then we ask. Sometimes we complain. Eventually, if nothing changes, we begin to notice how much of ourselves has been spent trying to make an uncertain thing certain.
+<p>There are no memories of that Sunday. And yet, losing the <button type="button" class="gloss" data-definition="Something&#32;that&#32;may&#32;happen.">possibility</button> of it can hurt.</p>
 
-These are not universal stages of grief. They are movements that can recur in a single afternoon. We can understand that a relationship is over and still reach for the phone as though understanding had changed nothing.
+<p>Perhaps when someone leaves our life, we lose more than the person we once knew. We also lose the future in which we had already made a place for them.</p>
 
-Ghalib gives the heart permission to be <button type="button" class="gloss" data-definition="Open to emotional hurt." data-definition-lang="en">vulnerable</button>:
+<p>In the beginning, a few minutes of someone’s attention can make an entire day beautiful. A brief conversation feels <button type="button" class="gloss" data-definition="Enough.">sufficient</button>.</p>
 
-<blockquote class="verse"><p lang="hi">दिल ही तो है न <button type="button" class="gloss" data-definition="पत्थर और ईंट" data-definition-lang="hi">संग-ओ-ख़िश्त</button> दर्द से भर न आए क्यूँ<br>रोएँगे हम हज़ार बार कोई हमें सताए क्यूँ</p><p><em>Dil hi to hai na sang-o-khisht, dard se bhar na aaye kyun<br>Royenge hum hazaar baar, koi hamein sataaye kyun</em></p><p>It is a heart, not stone or brick; why should it not fill with pain?<br>We shall weep a thousand times; why should anyone torment us?</p><cite>— <a href="https://rekhta.org/couplets/dil-hii-to-hai-na-sang-o-khisht-dard-se-bhar-na-aae-kyuun-mirza-ghalib-couplets">Mirza Ghalib</a> · English rendering by Khayaalnama</cite></blockquote>
+<p>As our <button type="button" class="gloss" data-definition="A&#32;feeling&#32;of&#32;warmth&#32;and&#32;care&#32;for&#32;someone.">affection</button> deepens, we begin to wonder whether we matter as much to them as they do to us.</p>
 
-There is no shame in having wanted more. Mutual affection is a reasonable hope. But hope becomes costly when we continually mistake the possibility of a relationship for the relationship itself.
+<p>What once seemed more than enough <button type="button" class="gloss" data-definition="Little&#32;by&#32;little.">gradually</button> begins to feel <button type="button" class="gloss" data-definition="Less&#32;than&#32;we&#32;feel&#32;we&#32;need.">insufficient</button>.</p>
 
-Leaving then involves two losses: the person as they were, and the person we believed they might become with us. The second can be harder to mourn because it has no history against which to test our imagination. An unlived future can remain perfect <button type="button" class="gloss" data-definition="Without a definite end." data-definition-lang="en">indefinitely</button>.
+<p>There is nothing unreasonable about wanting our affection to be <button type="button" class="gloss" data-definition="Returned&#32;or&#32;felt&#32;in&#32;response&#32;by&#32;the&#32;other&#32;person.">reciprocated</button>.</p>
 
-There is a particular helplessness in the following couplet: the departure has already happened, but the heart has not caught up with the decision.
+<p>The difficulty begins when the relationship we experience becomes increasingly different from the relationship we continue to imagine.</p>
 
-<blockquote class="verse"><p lang="hi">उठने को उठ तो आए <button type="button" class="gloss" data-definition="तेरे" data-definition-lang="hi">तिरे</button> <button type="button" class="gloss" data-definition="दहलीज़ या दरवाज़ा" data-definition-lang="hi">आस्ताँ</button> से हम<br>अब सोचते हैं लाएँगे तुझ-सा कहाँ से हम</p><p><em>Uthne ko uth to aaye tire aastaan se hum,<br>Ab sochte hain laayenge tujh-sa kahaan se hum.</em></p><p>I did rise and leave your threshold;<br>Now I wonder where I will find another like you.</p><cite>— Attributed to Majrooh Sultanpuri (unverified) · English rendering by Khayaalnama</cite></blockquote>
+<p>A delayed reply begins to bother us. We examine a change in someone’s tone. We explain why certain things hurt us, hoping that once they understand, things will change.</p>
 
-The question of finding another like them may have no satisfactory answer. We need not find a replacement for a person in order to begin living beyond their absence.
+<p>There is a certain sadness in having to ask someone to do something they once did simply because they wanted to.</p>
 
-Even after a decision has been made, habits linger. We see something amusing and instinctively think of sending it. We hear good news and briefly forget that the person is no longer the one we tell. The mind has accepted a fact that ordinary life is still learning.
+<p>Then we begin to question our own <button type="button" class="gloss" data-definition="How&#32;easily&#32;something&#32;affects&#32;us&#32;emotionally.">sensitivity</button>. Are we expecting too much? Why should something so seemingly <button type="button" class="gloss" data-definition="Seemingly&#32;unimportant.">insignificant</button> hurt this deeply?</p>
 
-One day, however, we discover that an evening has passed without waiting for anything. It is a modest event. No revelation announces it. We may even feel guilty for the relief, as though pain had been the last remaining proof of our <button type="button" class="gloss" data-definition="Genuineness of feeling." data-definition-lang="en">sincerity</button>.
+<p>Ghalib responds to this <button type="button" class="gloss" data-definition="Being&#32;open&#32;to&#32;emotional&#32;hurt.">vulnerability</button> with remarkable simplicity.</p>
 
-But there is no obligation to preserve suffering in order to honour affection. We can acknowledge what mattered, regret what failed, and still become interested in the world beyond it.
+<blockquote class="verse"><p lang="hi">दिल ही तो है न <button type="button" class="gloss" data-definition="पत्थर&#32;और&#32;ईंट" data-definition-lang="hi">संग-ओ-ख़िश्त</button> दर्द से भर न आए क्यूँ<br>रोएँगे हम हज़ार बार कोई हमें सताए क्यूँ</p><cite>— <a href="https://rekhta.org/couplets/dil-hii-to-hai-na-sang-o-khisht-dard-se-bhar-na-aae-kyuun-mirza-ghalib-couplets?lang=hi">मिर्ज़ा ग़ालिब</a></cite><p><em>Dil hi toh hai na sang-o-khisht, dard se bhar na aaye kyun,<br>Royenge hum hazaar baar, koi hamein sataaye kyun.</em></p><p>It is a heart, after all, not stone or brick. Why should it not fill with pain?<br>We shall weep a thousand times. Why should anyone torment us?</p></blockquote>
 
-Letting go is not an achievement we must perform for the person who left. It is the slow return of our attention to a life that belongs to us.
+<p>We often spend so much time questioning whether we have the right to feel hurt that we forget how natural it is to be affected by someone who matters to us.</p>
 
-The story we imagined may remain unfinished. Our own need not.
+<p>Sometimes, after having asked for so much, we find ourselves asking for very little.</p>
+
+<p>We stop complaining. We stop explaining.</p>
+
+<p>We might even believe that we have grown more patient, more understanding, more deeply in love.</p>
+
+<p><strong>Perhaps, at times, we are simply experiencing more pain.</strong></p>
+
+<p>It can take a long time to <button type="button" class="gloss" data-definition="Accept&#32;that&#32;something&#32;is&#32;true.">acknowledge</button> that someone may mean the world to us without feeling quite the same way about us.</p>
+
+<p>Understanding this, however, does not immediately make leaving any easier.</p>
+
+<p>Majrooh Sultanpuri captures the moment just after the decision.</p>
+
+<blockquote class="verse"><p lang="hi">अब सोचते हैं लाएँगे तुझ सा कहाँ से हम<br>उठने को उठ तो आए <button type="button" class="gloss" data-definition="तेरे" data-definition-lang="hi">तिरे</button> <button type="button" class="gloss" data-definition="दहलीज़&#32;या&#32;दरवाज़ा" data-definition-lang="hi">आस्ताँ</button> से हम</p><cite>— <a href="https://www.rekhta.org/couplets/ab-sochte-hain-laaenge-tujh-saa-kahaan-se-ham-majrooh-sultanpuri-couplets?lang=hi">मजरूह सुल्तानपुरी</a></cite><p><em>Ab sochte hain laayenge tujh sa kahaan se hum,<br>Uthne ko uth toh aaye tire aastaan se hum.</em></p><p>Now I wonder where I shall find another like you,<br>Though I have finally risen and walked away from your doorstep.</p></blockquote>
+
+<p>The <button type="button" class="gloss" data-definition="The&#32;act&#32;of&#32;leaving.">departure</button> has already taken place. And yet, the heart is still standing somewhere near that doorstep.</p>
+
+<p>Perhaps this is why letting go is rarely a single decision.</p>
+
+<p>We leave a relationship once, but we may have to let go of the expectations, habits and possibilities associated with it many times afterwards.</p>
+
+<p>We come across something amusing and <button type="button" class="gloss" data-definition="Naturally,&#32;without&#32;consciously&#32;deciding&#32;to.">instinctively</button> think of sharing it. We hear good news and briefly forget that they are no longer the person we would tell.</p>
+
+<p>The mind has accepted a reality that everyday life is still learning to live with.</p>
+
+<p>And what becomes of that ordinary Sunday? In our imagination, neither of us is tired or impatient. We never <button type="button" class="gloss" data-definition="Disagree&#32;angrily.">quarrel</button> over something <button type="button" class="gloss" data-definition="Of&#32;little&#32;importance.">trivial</button>. We never have to decide whose turn it is to make the tea.</p>
+
+<p>A Sunday we never lived can remain perfect <button type="button" class="gloss" data-definition="Without&#32;a&#32;definite&#32;end.">indefinitely</button>.</p>
+
+<p>Gradually, however, we begin to imagine a future again.</p>
+
+<p>We make plans. We return to things we had <button type="button" class="gloss" data-definition="Given&#32;too&#32;little&#32;time&#32;or&#32;attention&#32;to.">neglected</button>. An evening passes without our waiting for a message, and we realise it only afterwards.</p>
+
+<p>Life simply begins to occupy the space that waiting once did.</p>
+
+<p><strong>The story we imagined with someone may remain unfinished. Our own need not.</strong></p>
+
+<p><em>When we find it difficult to let go of someone, how much of what we miss is the person, and how much is the life we had imagined with them?</em></p>
